@@ -27,6 +27,10 @@
 main{margin-left:0}
 @media (max-width:1000px){.topbar{padding:18px 22px}.top-nav{gap:2px;margin-right:0}.top-nav .nav-link{padding:9px 11px;font-size:10px}.top-nav .nav-link span{display:none}}
 @media (max-width:700px){.topbar{display:block;padding:14px 14px 10px;background:rgba(12,13,13,.9)}.brand{width:max-content}.brand-mark{width:30px;height:30px}.brand-name{font-size:9px}.top-nav{width:100%;justify-content:flex-start;overflow-x:auto;margin:12px 0 0;padding:4px;border-radius:12px;scrollbar-width:none}.top-nav::-webkit-scrollbar{display:none}.top-nav .nav-link{padding:10px 13px;font-size:10px}.top-nav .nav-link span{display:inline;font-size:8px}.menu-toggle{display:none}.hero{margin-top:10px;padding-top:190px}}
+
+/* Animated technology centerpiece */
+.tech-animation{position:relative;width:180px;height:180px;display:flex;align-items:center;justify-content:center;animation:techFloat 6s ease-in-out infinite}.tech-animation:before,.tech-animation:after{content:"";position:absolute;border:1px solid rgba(210,180,119,.45);border-radius:50%;transform:rotate(-32deg)}.tech-animation:before{width:235px;height:83px;animation:techOrbit 8s linear infinite}.tech-animation:after{width:100px;height:235px;transform:rotate(44deg);border-color:rgba(210,180,119,.18);animation:techOrbitReverse 11s linear infinite}.tech-core{width:84px;height:84px;display:grid;place-content:center;gap:2px;text-align:center;border:1px solid rgba(210,180,119,.6);border-radius:50%;color:var(--gold-light);font:500 12px/1.1 var(--mono);letter-spacing:.12em;box-shadow:0 0 0 12px rgba(210,180,119,.035),0 0 35px rgba(210,180,119,.12);animation:corePulse 3s ease-in-out infinite}.tech-core span:nth-child(2){color:var(--gold);opacity:.6}.tech-symbol{position:absolute;color:var(--gold);font:500 14px var(--mono);opacity:.8}.symbol-left{left:-8px;top:31px;animation:symbolDrift 4s ease-in-out infinite}.symbol-right{right:-12px;bottom:30px;animation:symbolDrift 4s ease-in-out -1.7s infinite}.tech-node{position:absolute;width:6px;height:6px;border-radius:50%;background:var(--gold-light);box-shadow:0 0 0 5px rgba(210,180,119,.09),0 0 16px rgba(210,180,119,.7)}.node-one{top:19px;right:42px;animation:nodeBlink 2.5s ease-in-out infinite}.node-two{bottom:12px;left:48px;animation:nodeBlink 2.5s ease-in-out -1s infinite}.node-three{top:91px;left:-18px;animation:nodeBlink 2.5s ease-in-out -1.8s infinite}.tech-line{position:absolute;height:1px;background:var(--gold);transform-origin:left center;opacity:.5}.line-a{width:67px;left:3px;top:42px;transform:rotate(25deg)}.line-b{width:76px;right:-4px;bottom:43px;transform:rotate(-28deg)}@keyframes techFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}@keyframes techOrbit{to{transform:rotate(328deg)}}@keyframes techOrbitReverse{to{transform:rotate(-316deg)}}@keyframes corePulse{0%,100%{box-shadow:0 0 0 12px rgba(210,180,119,.035),0 0 35px rgba(210,180,119,.12)}50%{box-shadow:0 0 0 18px rgba(210,180,119,.06),0 0 52px rgba(210,180,119,.25)}}@keyframes symbolDrift{0%,100%{transform:translate(0,0);opacity:.55}50%{transform:translate(4px,-7px);opacity:1}}@keyframes nodeBlink{0%,100%{opacity:.45;transform:scale(.8)}50%{opacity:1;transform:scale(1.3)}}
+@media (prefers-reduced-motion:reduce){.tech-animation,.tech-animation:before,.tech-animation:after,.tech-core,.tech-symbol,.tech-node{animation:none}}
     </style>
   </head>
   <body>
@@ -55,7 +59,13 @@ main{margin-left:0}
           <div class="hero-actions"><a class="button button-primary" href="#projetos">Ver meus projetos <span>↘</span></a><a class="text-link" href="mailto:williamszatt@gmail.com">Entrar em contato <span>↗</span></a></div>
         </div>
         <div class="hero-meta">
-          <div class="portrait-frame"><div class="portrait-orbit orbit-one"></div><div class="portrait-orbit orbit-two"></div><div class="portrait-core">WSZ</div><span class="portrait-caption">01 / IDENTIDADE</span></div>
+          <div class="portrait-frame"><div class="portrait-orbit orbit-one"></div><div class="portrait-orbit orbit-two"></div><div class="tech-animation" aria-label="Animação abstrata de tecnologia" role="img">
+              <div class="tech-symbol symbol-left">&lt;/&gt;</div>
+              <div class="tech-symbol symbol-right">{ }</div>
+              <div class="tech-core"><span>01</span><span>10</span><span>01</span></div>
+              <i class="tech-node node-one"></i><i class="tech-node node-two"></i><i class="tech-node node-three"></i>
+              <span class="tech-line line-a"></span><span class="tech-line line-b"></span>
+            </div><span class="portrait-caption">01 / IDENTIDADE</span></div>
           <div class="hero-note"><span>“</span><p>Proativo, comprometido com boas práticas e sempre em busca de evoluir como desenvolvedor.</p></div>
         </div>
         <div class="scroll-cue"><span class="scroll-line"></span> role para descobrir</div>
